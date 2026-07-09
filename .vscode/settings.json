@@ -1,0 +1,12 @@
+{
+    "files.associations": {
+        "ostream": "cpp",
+        "vector": "cpp"
+    },
+    // "code-runner.executorMap": {
+    // "cpp": "cd $dir && g++ -std=c++11 *.cpp Dog/*.cpp Animal/*.cpp -o $dir$fileNameWithoutExt.exe && $dir$fileNameWithoutExt.exe"
+    // },
+    // "code-runner.runInTerminal": true,
+    // "code-runner.saveAllFilesBeforeRun": true,
+    // "code-runner.clearPreviousOutput": true
+}

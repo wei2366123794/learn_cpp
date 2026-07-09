@@ -1,0 +1,33 @@
+{
+    "configurations": [
+        {
+            "name": "C/C++: g++.exe 构建和调试活动文件",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${fileDirname}\\${fileBasenameNoExtension}.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "D:\\app\\scoop\\apps\\mingw-winlibs-llvm-msvcrt\\current\\bin",
+            "environment": [],
+            "externalConsole": false,
+            "MIMode": "gdb",
+            "miDebuggerPath": "D:\\app\\scoop\\apps\\mingw-winlibs-llvm-msvcrt\\current\\bin\\gdb.exe",
+            "setupCommands": [
+                {
+                    "description": "为 gdb 启用整齐打印",
+                    "text": "-enable-pretty-printing",
+                    "ignoreFailures": true
+                },
+            ],
+            "logging": {
+                "engineLogging": false, // 禁用诊断引擎日志
+                "moduleLoad": false, // 禁用模块加载日志
+                "programOutput": true, // 启用程序输出（必须为true）
+                "trace": false, // 禁用适配器命令跟踪
+                "traceResponse": false // 禁用命令响应跟踪
+            },
+            "preLaunchTask": "C/C++: g++.exe 生成活动文件"
+        }
+    ],
+    "version": "2.0.0"
+}
